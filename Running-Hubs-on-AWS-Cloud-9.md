@@ -1,6 +1,5 @@
 Issue: https://github.com/mozilla/hubs/issues/411
 
-
 - Create a new environment. You'll probably need an m3.medium instance at least, since yarn can consume a lot of memory at times.
 - Upgrade nodejs: `$ nvm install 9`
 - [Install yarn](https://yarnpkg.com/en/docs/install#centos-stable)
