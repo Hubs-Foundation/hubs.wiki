@@ -18,10 +18,11 @@
 	- [Pausing](#pausing)
 	- [Using Chat](#using-chat)
 	- [Using the Camera](#using-the-camera)
+		- [Mirror Mode](#mirror-mode)
+		- [Focus and Track Mode](#focus-and-track-mode)
 	- [Using the Pen](#using-the-pen)
 	- [Sharing Your Screen or Phone/Web Cam](#sharing-your-screen-or-phoneweb-cam)
 - [Controls](#controls)
-
 
 ## Scenes
 
@@ -108,7 +109,7 @@ The chat also lets you run special commands; Type "/help" to see a list of them.
 The camera lets you take photos of the room and adds those photos to the room as image objects. 
 When you take a photo, it also appears in chat, where you can copy the URL or tweet it with the "Share" button.
 
-![camera-photo[(images/camera-photo.png)
+![camera-photo](images/camera-photo.png)
 
 #### Mirror Mode
 You can toggle the camera into "mirror" mode. This changes your view on desktop to display what the camera is 
