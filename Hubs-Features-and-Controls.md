@@ -16,6 +16,7 @@
 	- [Creating Objects](#creating-objects)
 	- [Moving Objects](#moving-objects)
 	- [Pausing](#pausing)
+	- [Pinning](#pinning)
 	- [Using Chat](#using-chat)
 	- [Using the Camera](#using-the-camera)
 		- [Mirror Mode](#mirror-mode)
