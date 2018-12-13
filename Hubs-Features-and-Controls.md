@@ -12,6 +12,8 @@
 	- [Entering on a Mobile VR Headset](#entering-on-a-mobile-vr-headset)
 - [In Room Experience](#in-room-experience)
 	- [Moving Around](#moving-around)
+		- [Fly Mode](#fly-mode)
+		- [Growing and Shrinking](#growing-and-shrinking)
 	- [Muting](#muting)
 	- [Creating Objects](#creating-objects)
 	- [Moving Objects](#moving-objects)
@@ -79,6 +81,12 @@ take photos, share your screen or camera, use the text chat, and draw with a pen
 
 ### Moving Around
 See the [controls section](#controls) for your device below
+
+#### Fly Mode
+Use the "/fly" command in chat to toggle fly mode.
+
+#### Growing and Shrinking
+Use the "/grow" and "/shrink" commands in chat to change the size of your avatar.
 
 ### Muting
 Click on the microphone icon to mute yourself.
