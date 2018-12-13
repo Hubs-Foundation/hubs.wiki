@@ -1,3 +1,28 @@
+- [Scenes](#scenes)
+	- [Scene Browser](#scene-browser)
+	- [Custom Scenes](#custom-scenes)
+- [Lobbies and Rooms](#lobbies-and-rooms)
+	- [Sharing Invites](#sharing-invites)
+	- [Receiving Invites](#receiving-invites)
+	- [User List](#user-list)
+	- [Chat](#chat)
+	- [Notifications](#notifications)
+	- [Name & Avatar](#name--avatar)
+	- [Entering a Room](#entering-a-room)
+	- [Entering on a Mobile VR Headset](#entering-on-a-mobile-vr-headset)
+- [In Room Experience](#in-room-experience)
+	- [Moving Around](#moving-around)
+	- [Muting](#muting)
+	- [Creating Objects](#creating-objects)
+	- [Moving Objects](#moving-objects)
+	- [Pausing](#pausing)
+	- [Using Chat](#using-chat)
+	- [Using the Camera](#using-the-camera)
+	- [Using the Pen](#using-the-pen)
+	- [Sharing Your Screen or Phone/Web Cam](#sharing-your-screen-or-phoneweb-cam)
+- [Controls](#controls)
+
+
 ## Scenes
 
 ![scenes](images/scenes.png)
