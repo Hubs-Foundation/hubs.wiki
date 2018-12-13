@@ -95,6 +95,10 @@ actions on objects. You can still speak with other users in pause mode.
 
 ![object-actions](images/object-actions.png)
 
+### Pinning
+By default, objects disappear when their owners (the person that last touched them) leaves the room. 
+If you would like an object to stay in the room permanently, you can click on the "pin" button in pause mode.
+
 ### Using Chat
 The chat lets you message users who are in the room and in the lobby. You can also use the chat to create text objects 
 in the room; Type a message into chat and click on the the small "Create Object" button to the left. 
