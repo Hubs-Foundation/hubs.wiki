@@ -47,7 +47,7 @@ Simply click the "Mobile Headset" device option and then follow the instructions
 
 ## In Room Experience
 Once you've entered a room, you can move around, speak to other users in the room, create and manipulate objects, 
-take pictures, share your screen or camera, use the text chat, and draw with a pen.
+take photos, share your screen or camera, use the text chat, and draw with a pen.
 
 ![room](images/room.png)
 
@@ -68,17 +68,29 @@ You can move, rotate and scale objects freely in the room.
 The pause button toggles pause mode. It pauses other users and lets you block others and remove, pin and perform other 
 actions on objects. You can still speak with other users in pause mode.
 
+![object-actions](images/object-actions.png)
+
 ### Using Chat
 The chat lets you message users who are in the room and in the lobby. You can also use the chat to create text objects 
 in the room; Type a message into chat and click on the the small "Create Object" button to the left. 
 The chat also lets you run special commands; Type "/help" to see a list of them.
 
 ### Using the Camera
-The camera lets you take pictures of the room and adds those pictures to the room as image objects. 
-When you take a picture, it also appears in chat, where you can copy the URL or tweet it with the "Share" button.
+The camera lets you take photos of the room and adds those photos to the room as image objects. 
+When you take a photo, it also appears in chat, where you can copy the URL or tweet it with the "Share" button.
+
+![camera-photo[(images/camera-photo.png)
+
+#### Mirror Mode
+You can toggle the camera into "mirror" mode. This changes your view on desktop to display what the camera is 
+seeing. The view will update if another user moves the camera.
+
+#### Focus and Track Mode
+You can also "focus" the camera or toggle it into "track" mode by clicking on respective buttons on an object. 
+The camera will point towards or follow the object when it is moved.
 
 ### Using the Pen
-The pen lets you draw in 3D space. You can change the pen's size and color.
+The pen lets you draw in 3D space. You can also change the pen's size and color.
 
 ### Sharing Your Screen or Phone/Web Cam
 You can share your desktop screen, webcam or phone camera with users in the room. The shared media will appear like a 
