@@ -19,6 +19,7 @@
 	- [Moving Objects](#moving-objects)
 	- [Pausing](#pausing)
 	- [Pinning](#pinning)
+	- [Blocking](#blocking)
 	- [Using Chat](#using-chat)
 	- [Using the Camera](#using-the-camera)
 		- [Mirror Mode](#mirror-mode)
@@ -100,14 +101,19 @@ You can add a video with the "Create Object" button or by pasting or dragging an
 You can move, rotate and scale objects freely in the room.
 
 ### Pausing
-The pause button toggles pause mode. It pauses other users and lets you block others and remove, pin and perform other 
-actions on objects. You can still speak with other users in pause mode.
+The pause button toggles pause mode. It pauses other users (they stop moving, from your point of view) and lets you 
+block others and remove, pin and perform other actions on objects. You can still speak with other users in pause mode.
 
 ![object-actions](images/object-actions.png)
 
 ### Pinning
 By default, objects disappear when their owners (the person that last touched them) leaves the room. 
 If you would like an object to stay in the room permanently, you can click on the "pin" button in pause mode.
+
+### Blocking
+In pause mode, a "block" button appears on each user's avatar. You can click on this button to block the user. 
+When you block a user, they disappear from your view and you stop receiving their audio. Other users can still see
+users that you choose to block.
 
 ### Using Chat
 The chat lets you message users who are in the room and in the lobby. You can also use the chat to create text objects 
