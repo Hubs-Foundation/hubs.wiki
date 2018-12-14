@@ -71,7 +71,7 @@ Simply click the "Mobile Headset" device option and then follow the instructions
 
 ## In Room Experience
 Once you've entered a room, you can move around, speak to other users in the room, create and manipulate objects, 
-take photos, share your screen or camera, use the text chat, and draw with a pen.
+take photos, share your screen or camera, use the text chat, and draw with a pen. See the [[Hubs Controls]] page for more details about your particular device.
 
 ![room](images/room.png)
 
