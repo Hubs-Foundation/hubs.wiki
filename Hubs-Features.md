@@ -136,5 +136,5 @@ You can share your desktop screen, webcam or phone camera with users in the room
 video in the room. You can remove the shared media in pause mode.
 
 ## Controls
-TODO
+See the [[Hubs Controls]] page for details about your device.
 
