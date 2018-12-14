@@ -1,6 +1,5 @@
 - [Scenes](#scenes)
 	- [Scene Browser](#scene-browser)
-	- [Custom Scenes](#custom-scenes)
 - [Lobbies and Rooms](#lobbies-and-rooms)
 	- [Sharing Invites](#sharing-invites)
 	- [Receiving Invites](#receiving-invites)
@@ -31,10 +30,7 @@
 ## Scenes
 
 ### Scene Browser
-Hubs currently has five built-in scenes for you to choose from. 
-
-### Custom Scenes
-If you're an advanced user, you can also create your own custom scene, either using Spoke, our scene creation tool, or the "options" dialog on the scene browser.
+Hubs currently has five built-in scenes for you to choose from. If you're an advanced user, you can also create your own custom scene, either using Spoke, our scene creation tool, or the "options" dialog on the scene browser.
 
 ## Lobbies and Rooms
 Once you create a room, you'll be placed in the room's lobby. The lobby allows you to preview the room and any users who might already be in the room. 
