@@ -30,8 +30,6 @@
 
 ## Scenes
 
-![scenes](images/scenes.png)
-
 ### Scene Browser
 Hubs currently has five built-in scenes for you to choose from. 
 
