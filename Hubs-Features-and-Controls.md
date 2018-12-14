@@ -129,7 +129,7 @@ You can also "focus" the camera or toggle it into "track" mode by clicking on re
 The camera will point towards or follow the object when it is moved.
 
 ### Using the Pen
-The pen lets you draw in 3D space. You can also change the pen's size and color.
+The pen lets you draw in 3D space. You can also change the pen's size and color and undo strokes.
 
 ### Sharing Your Screen or Phone/Web Cam
 You can share your desktop screen, webcam or phone camera with users in the room. The shared media will appear like a 
