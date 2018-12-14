@@ -1,3 +1,5 @@
+<!-- You can use https://magnetikonline.github.io/markdown-toc-generate/ to regenerate the table of contents -->
+
 - [Scenes](#scenes)
 	- [Scene Browser](#scene-browser)
 - [Lobbies and Rooms](#lobbies-and-rooms)
