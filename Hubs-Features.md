@@ -63,7 +63,7 @@ Use this dialog to choose a name and avatar. Advanced users can also specify a c
 
 ### Entering a Room
 When you're ready to enter a room, you'll be asked to pick a name and avatar, if you haven't already, 
-choose an appropriate device, then setup and test your audio.
+choose an appropriate device, then set-up and test your audio.
 
 ### Entering on a Mobile VR Headset
 If you've visited a Hubs room on a desktop or smartphone, you can use the "Mobile Headset" device option to easily 
@@ -71,7 +71,7 @@ enter a room from your desktop or phone to a standalone headset, like the Oculus
 desktop to smartphone-based VR device, like the Google Daydream View or Samsung Gear VR. 
 Simply click the "Mobile Headset" device option and then follow the instructions in your VR Headset.
 
-## In Room Experience
+## In-Room Experience
 Once you've entered a room, you can move around, speak to other users in the room, create and manipulate objects, 
 take photos, share your screen or camera, use the text chat, and draw with a pen. See the [[Hubs Controls]] page for more details about your particular device.
 
@@ -113,7 +113,7 @@ users that you choose to block.
 
 ### Using Chat
 The chat lets you message users who are in the room and in the lobby. You can also use the chat to create text objects 
-in the room; Type a message into chat and click on the the small "Create Object" button to the left. 
+in the room; Type a message into chat and click on the small "Create Object" button to the left. 
 The chat also lets you run special commands; Type "/help" to see a list of them.
 
 ### Using the Camera
