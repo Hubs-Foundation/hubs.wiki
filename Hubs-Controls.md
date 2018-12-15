@@ -17,7 +17,7 @@ https://magnetikonline.github.io/markdown-toc-generate/ to generate a table of c
     <tr>
         <th>Action</th>
         <th>Controls</th>
-        <th>Notes</th>
+        <th>Context</th>
     </tr>
     <tr>
         <td>Move</td>
@@ -46,7 +46,7 @@ https://magnetikonline.github.io/markdown-toc-generate/ to generate a table of c
     <tr>
         <th>Actions</th>
         <th>Controls</th>
-        <th>Notes</th>
+        <th>Context</th>
     </tr>
     <tr>
         <td>Move</td>
@@ -128,7 +128,7 @@ You can also use the [keyboard keys](#keyboard-and-mouse-controls) listed above 
     <tr>
         <th>Actions</th>
         <th>Controls</th>
-        <th>Notes</th>
+        <th>Context</th>
     </tr>
     <tr>
         <td>Move</td>
@@ -205,7 +205,7 @@ You can also use the [keyboard keys](#keyboard-and-mouse-controls) listed above 
     <tr>
         <th>Actions</th>
         <th>Controls</th>
-        <th>Notes</th>
+        <th>Context</th>
     </tr>
     <tr>
         <td>Move</td>
@@ -295,7 +295,7 @@ You can also use the [keyboard keys](#keyboard-and-mouse-controls) listed above 
     <tr>
         <th>Actions</th>
         <th>Controls</th>
-        <th>Notes</th>
+        <th>Context</th>
     </tr>
     <tr>
         <td>Turn</td>
@@ -355,7 +355,7 @@ You can also use the [keyboard keys](#keyboard-and-mouse-controls) listed above 
     <tr>
         <th>Actions</th>
         <th>Controls</th>
-        <th>Notes</th>
+        <th>Context</th>
     </tr>
     <tr>
         <td>Turn</td>
@@ -410,7 +410,7 @@ You can also use the [keyboard keys](#keyboard-and-mouse-controls) listed above 
     <tr>
         <th>Actions</th>
         <th>Controls</th>
-        <th>Notes</th>
+        <th>Context</th>
     </tr>
     <tr>
         <td>Move</td>
