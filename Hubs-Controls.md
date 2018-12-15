@@ -89,6 +89,11 @@ https://magnetikonline.github.io/markdown-toc-generate/ to generate a table of c
         <td>While holding an object</td>
     </tr>
     <tr>
+        <td>Move object closer/away</td>
+        <td>Mouse wheel</td>
+        <td>While holding an object</td>
+    </tr>
+    <tr>
         <td>Drop pen or camera</td>
         <td>Right mouse button or Escape</td>
         <td>While holding a pen or camera</td>
@@ -164,6 +169,11 @@ You can also use the [keyboard keys](#keyboard-and-mouse-controls) listed above 
         <td>Scale object</td>
         <td>Move both hands together or apart while holding object</td>
         <td>While holding an object</td>
+    </tr>
+    <tr>
+        <td>Move object closer/away</td>
+        <td>Up/down on right thumbstick</td>
+        <td>While holding an object with cursor</td>
     </tr>
     <tr>
         <td>Drop pen or camera</td>
@@ -258,6 +268,11 @@ You can also use the [keyboard keys](#keyboard-and-mouse-controls) listed above 
         <td>While holding an object</td>
     </tr>
     <tr>
+        <td>Move object closer/away</td>
+        <td>Swipe up/down on right touchpad</td>
+        <td>While holding an object with cursor</td>
+    </tr>
+    <tr>
         <td>Drop pen or camera</td>
         <td>Right mouse button</td>
         <td>While holding a pen or camera</td>
@@ -318,6 +333,11 @@ You can also use the [keyboard keys](#keyboard-and-mouse-controls) listed above 
         <td></td>
     </tr>
     <tr>
+        <td>Move object closer/away</td>
+        <td>Swipe up/down on touchpad</td>
+        <td>While holding an object</td>
+    </tr>
+    <tr>
         <td>Drop pen or camera</td>
         <td>Press center of touchpad</td>
         <td>While holding a pen or camera</td>
@@ -373,6 +393,11 @@ You can also use the [keyboard keys](#keyboard-and-mouse-controls) listed above 
         <td></td>
     </tr>
     <tr>
+        <td>Move object closer/away</td>
+        <td>Swipe up/down on touchpad</td>
+        <td>While holding an object</td>
+    </tr>
+    <tr>
         <td>Drop pen or camera</td>
         <td>Press center of touchpad</td>
         <td>While holding a pen or camera</td>
@@ -395,6 +420,11 @@ You can also use the [keyboard keys](#keyboard-and-mouse-controls) listed above 
     <tr>
         <td>Undo pen stroke</td>
         <td>Press top of touchpad</td>
+        <td>While holding a pen</td>
+    </tr>
+    <tr>
+        <td>Move pen closer/away</td>
+        <td>Swipe up/down on touchpad</td>
         <td>While holding a pen</td>
     </tr>
     <tr>
@@ -431,6 +461,11 @@ You can also use the [keyboard keys](#keyboard-and-mouse-controls) listed above 
         <td>Grab object</td>
         <td>Right Trigger</td>
         <td></td>
+    </tr>
+    <tr>
+        <td>Move object closer/away</td>
+        <td>Up/down on left joystick while holding left trigger</td>
+        <td>While holding an object</td>
     </tr>
     <tr>
         <td>Spawn pen</td>
