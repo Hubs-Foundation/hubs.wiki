@@ -1,4 +1,7 @@
-<!-- You can use https://truben.no/table/ to edit these tables and https://magnetikonline.github.io/markdown-toc-generate/ to generate a table of contents -->
+<!-- 
+https://truben.no/table/ to edit these tables
+https://magnetikonline.github.io/markdown-toc-generate/ to generate a table of contents
+-->
 
 - [Touchscreen Controls](#touchscreen-controls)
 - [Keyboard and Mouse Controls](#keyboard-and-mouse-controls)
@@ -17,8 +20,18 @@
         <th>Notes</th>
     </tr>
     <tr>
-        <td>Movement</td>
-        <td>- Pinch to move forward and backward.<br/>- Single-finger drag to rotate.<br/>- Virtual joysticks to move and rotate</td>
+        <td>Move</td>
+        <td>Pinch</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Rotate</td>
+        <td>Single-finger drag</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Move and Rotate</td>
+        <td>On-screen joysticks</td>
         <td></td>
     </tr>
     <tr>
@@ -36,8 +49,23 @@
         <th>Notes</th>
     </tr>
     <tr>
-        <td>Movement</td>
-        <td>- Arrow keys or W, A, S and D on your keyboard to move<br/>- Q and E or your left mouse button to turn<br/>- Right mouse button to teleport<br/>- Shift key to move faster</td>
+        <td>Move</td>
+        <td>Arrow or W, A, S, D keys</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Turn</td>
+        <td>Q and E or left mouse button</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Teleport</td>
+        <td>Right mouse button</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Move faster</td>
+        <td>Shift</td>
         <td></td>
     </tr>
     <tr>
@@ -103,8 +131,23 @@ You can also use the [keyboard keys](#keyboard-and-mouse-controls) listed above 
         <th>Notes</th>
     </tr>
     <tr>
-        <td>Movement</td>
-        <td>- Use the thumbstick on your left controller to move<br/>- Use the thumbstick on your right controller to turn<br/>- B or Y buttons to move faster<br/>- Trigger on either controller to teleport</td>
+        <td>Move</td>
+        <td>Left controller thumbstick</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Turn</td>
+        <td>Right controller thumbstick</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Move faster</td>
+        <td>B or Y buttons to move faster</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Teleport</td>
+        <td>Trigger</td>
         <td></td>
     </tr>
     <tr>
@@ -255,8 +298,13 @@ You can also use the [keyboard keys](#keyboard-and-mouse-controls) listed above 
         <th>Notes</th>
     </tr>
     <tr>
-        <td>Movement</td>
-        <td>- Press left or right on the touchpad to turn<br/>- Trigger to teleport</td>
+        <td>Turn</td>
+        <td>Touchpad left/right</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Teleport</td>
+        <td>Trigger</td>
         <td></td>
     </tr>
     <tr>
@@ -310,8 +358,13 @@ You can also use the [keyboard keys](#keyboard-and-mouse-controls) listed above 
         <th>Notes</th>
     </tr>
     <tr>
-        <td>Movement</td>
-        <td>- Press left or right on the touchpad to turn<br/>- Press center of touchpad to teleport</td>
+        <td>Turn</td>
+        <td>Touchpad left/right</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Teleport</td>
+        <td>Trigger</td>
         <td></td>
     </tr>
     <tr>
@@ -360,8 +413,18 @@ You can also use the [keyboard keys](#keyboard-and-mouse-controls) listed above 
         <th>Notes</th>
     </tr>
     <tr>
-        <td>Movement</td>
-        <td>- Left joystick to move<br/>- Left trigger to move faster<br/>- Left/right bumper to turn</td>
+        <td>Move</td>
+        <td>Left joystick</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Move faster</td>
+        <td>Left trigger</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Turn</td>
+        <td>Left/right bumper</td>
         <td></td>
     </tr>
     <tr>
