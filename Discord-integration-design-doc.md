@@ -44,9 +44,9 @@ When `/room off` is run the bot removes the room from the topic, but the room do
 
 Since the room is created via the bot command, we need a way to let the user choose a scene. There are some new mechanisms needed:
 
-- *Default scene*: There will be a global (and perhaps eventually, Hub-specific) default scene choice for new rooms.
-- *Scene selection on room load*: When the owner loads the room, if the default scene is selected, a one-time modal will pop up letting them choose a new scene.
-- *Scene changing*: The room owner will always have the ability to change the scene of the room. When the scene is changed, for now we can just throw up a hard modal on everyone in the room that forces them to refresh.
+- **Default scene**: There will be a global (and perhaps eventually, Hub-specific) default scene choice for new rooms.
+- **Scene selection on room load**: When the owner loads the room, if the default scene is selected, a one-time modal will pop up letting them choose a new scene.
+- **Scene changing**: The room owner will always have the ability to change the scene of the room. When the scene is changed, for now we can just throw up a hard modal on everyone in the room that forces them to refresh.
 
 ## Permissions + Security
 
@@ -58,6 +58,7 @@ There are a three enforced permissions we need to implement for a v1:
 
 These permissions should be granted to the owner of the room and any discord user that has "Manage Channels" permission. We'll need to read the permissions data from Discord's API regularly (perhaps on room join) and apply the proper Hubs-level permissions to that users account. Permissions will be room-local for now. (No categories, etc.)
 
+A permission stretch goal would be to implement the "Unpin any object" and "Remove any object" permissions, which we'd grant to the same users (and deny to others.) This would enable the pinning use case for channel rooms whereby a bad actor would not be able to unpin objects they did not create.
 Note that these permissions do not require us build the component-filtering enforcement mechanism for now, but we will need the Janus kick facility and will need to lock down the room REST API.
 
 ## Hub abstraction
