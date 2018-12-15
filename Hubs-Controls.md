@@ -95,12 +95,7 @@ You can also use the [keyboard keys](#keyboard-and-mouse-controls) listed above 
     </tr>
     <tr>
         <td>Movement</td>
-        <td><ul>
-<li>Use the thumbstick on your left controller to move</li>
-<li>Use the thumbstick on your right controller to turn</li>
-<li>B or Y buttons to move faster</li>
-<li>Trigger on either controller to teleport</li>
-</ul></td>
+        <td>- Use the thumbstick on your left controller to move<br/>- Use the thumbstick on your right controller to turn<br/>- B or Y buttons to move faster<br/>- Trigger on either controller to teleport</td>
         <td></td>
     </tr>
     <tr>
