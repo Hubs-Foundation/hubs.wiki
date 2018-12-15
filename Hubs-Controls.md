@@ -9,7 +9,7 @@
     </tr>
     <tr>
         <td>Movement</td>
-        <td>Pinch to move forward and backward.<br/>Single-finger drag to rotate.<br/>Virtual joysticks to move and rotate</td>
+        <td>- Pinch to move forward and backward.<br/>- Single-finger drag to rotate.<br/>- Virtual joysticks to move and rotate</td>
         <td></td>
     </tr>
     <tr>
@@ -28,12 +28,12 @@
     </tr>
     <tr>
         <td>Movement</td>
-        <td>Arrow keys or "W", "A", "S" and "D" on your keyboard to move<br/>"Q" and "E" or your left mouse button to turn<br/>Right mouse button to teleport<br/>Shift key to move faster</td>
+        <td>- Arrow keys or W, A, S and D on your keyboard to move<br/>- Q and E or your left mouse button to turn<br/>- Right mouse button to teleport<br/>- Shift key to move faster</td>
         <td></td>
     </tr>
     <tr>
         <td>Pause mode</td>
-        <td>Hold down "Space" to enter pause mode</td>
+        <td>Hold down Space to enter pause mode</td>
         <td></td>
     </tr>
     <tr>
@@ -47,9 +47,14 @@
         <td></td>
     </tr>
     <tr>
-        <td>Exit camera mirror mode</td>
-        <td>Escape</td>
-        <td></td>
+        <td>Scale object</td>
+        <td>Shift + Mouse wheel</td>
+        <td>While holding an object</td>
+    </tr>
+    <tr>
+        <td>Drop pen or camera</td>
+        <td>Right mouse button or Escape</td>
+        <td>While holding a pen or camera</td>
     </tr>
     <tr>
         <td>Next/previous pen color</td>
@@ -72,13 +77,75 @@
         <td>While holding a camera</td>
     </tr>
     <tr>
-        <td>Drop pen or camera</td>
-        <td>Right mouse button or "Escape"</td>
-        <td>While holding a pen or camera</td>
+        <td>Exit camera mirror mode</td>
+        <td>Escape</td>
+        <td></td>
+    </tr>
+</table>
+
+## Oculus Touch Controls
+
+You can also use the keyboard keys listed above while using your Oculus Rift.
+
+<table>
+    <tr>
+        <th>Actions</th>
+        <th>Controls</th>
+        <th>Notes</th>
+    </tr>
+    <tr>
+        <td>Movement</td>
+        <td>- Use the thumbstick on your left controller to move<br/>- Use the thumbstick on your right controller to turn<br/>- B or Y buttons to move faster<br/>- Trigger on either controller to teleport</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Pause mode</td>
+        <td>Hold down A or X on your controller or Space on your keyboard to enter pause mode</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Grab object</td>
+        <td>Grip button on either controller</td>
+        <td></td>
     </tr>
     <tr>
         <td>Scale object</td>
-        <td>Shift + Mouse wheel</td>
+        <td>Move both hands together or apart while holding object</td>
         <td>While holding an object</td>
+    </tr>
+    <tr>
+        <td>Draw with pen</td>
+        <td>Trigger</td>
+        <td>While holding a pen</td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Drop pen or camera</td>
+        <td>Right mouse button or Escape</td>
+        <td>While holding a pen or camera</td>
+    </tr>
+    <tr>
+        <td>Next/previous pen color</td>
+        <td>Left/right on thumbstick</td>
+        <td>While holding a pen</td>
+    </tr>
+    <tr>
+        <td>Change pen size</td>
+        <td>Up/down on thumbstick</td>
+        <td>While holding a pen</td>
+    </tr>
+    <tr>
+        <td>Undo pen stroke</td>
+        <td>B or Y button</td>
+        <td>While holding a pen</td>
+    </tr>
+    <tr>
+        <td>Take photo</td>
+        <td>Trigger</td>
+        <td>While holding a camera</td>
     </tr>
 </table>
