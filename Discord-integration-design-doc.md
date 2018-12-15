@@ -10,6 +10,10 @@ A room can now have an optional OAuth provider. For example, if a room is marked
 
 Pinning will be disallowed unless you have an email address associated with the account. So now if you come in from Discord you won't be able to pin unless you add your email address to your account. This is so we have a fallback way to let the user log in if they lose their Discord account, etc.
 
+## Room ownership
+
+A room will now have an optional owner account id. Rooms created with the Discord integration will (as described below) always have an owner.
+
 ## Room binding semantics
 
 At any time, a user in Discord can run two commands:
@@ -22,3 +26,38 @@ or
 
 What this will do is turn on or off room binding for the current channel. To start this can be done by anyone but eventually we probably want to only allow users who have "Manage Channels" permission to run these commands.
 
+When the `/room` command is run on a new channel:
+
+* The bot first checks if the user has a Hubs account. If not, the user is DM'ed by the bot a link to an OAuth flow they can use to create their Hubs account. This is necessary because we want the room created to be owned by that user.
+
+Once the Hubs account is available for the user, upon the next run of `/room`:
+
+* The bot creates a new room with the default scene (see below)
+* The bot stores internal state in reticulum associating the room with the channel
+* The bot maintains a contract that the room URL is in the topic. If the topic changes, the bot always appends ` | Room: <Hub URL>` to the topic name until `/room off` is run.
+
+If someone changes the topic the bot should message them saying something like "Hi, I added the room URL back to the topic. If you want to unbind the room for this channel just run `/room off`"
+
+When `/room off` is run the bot removes the room from the topic, but the room doesn't get closed. (for now)
+
+## Scene selection
+
+Since the room is created via the bot command, we need a way to let the user choose a scene. There are some new mechanisms needed:
+
+- *Default scene*: There will be a global (and perhaps eventually, Hub-specific) default scene choice for new rooms.
+- *Scene selection on room load*: When the owner loads the room, if the default scene is selected, a one-time modal will pop up letting them choose a new scene.
+- *Scene changing*: The room owner will always have the ability to change the scene of the room.
+
+## Permissions + Security
+
+There are a three enforced permissions we need to implement for a v1:
+
+- Kicking
+- Muting
+- Manage rooms (Change name, scene of a room, or close the room)
+
+These two permissions should be granted to the owner of the room and any discord user that has "Manage Channels" permission.
+
+## Hub abstraction
+
+It seems likely that we will want to have a 1-1 internal "hub" abstraction to a guild to support these use cases and hang permissions off of, etc. But this hub abstraction will not be exposed to users.
