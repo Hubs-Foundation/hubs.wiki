@@ -2,9 +2,9 @@
 
 Logging in via an OAuth provider will create an account for that user if that browser is not cookied. If cookied it will add the new identity to their existing account. Account can now be in one of three states:
 
-A. Authenticatable via email
-B. Authenticatable via one or more OAuth providers (eg Discord or Slack)
-C. Authenticatable via both email and one or more OAuth providers
+1. Authenticatable via email
+2. Authenticatable via one or more OAuth providers (eg Discord or Slack)
+3. Authenticatable via both email and one or more OAuth providers
 
 Pinning will be disallowed unless you have an email address associated with the account. So now if you come in from Discord you won't be able to pin unless you add your email address to your account. This is so we have a fallback way to let the user log in if they lose their Discord account, etc.
 
