@@ -56,7 +56,9 @@ There are a three enforced permissions we need to implement for a v1:
 - Muting
 - Manage rooms (Change name, scene of a room, or close the room)
 
-These two permissions should be granted to the owner of the room and any discord user that has "Manage Channels" permission.
+These permissions should be granted to the owner of the room and any discord user that has "Manage Channels" permission. We'll need to read the permissions data from Discord's API regularly (perhaps on room join) and apply the proper Hubs-level permissions to that users account. Permissions will be room-local for now. (No categories, etc.)
+
+Note that these permissions do not require us build the component-filtering enforcement mechanism for now, but we will need the Janus kick facility and will need to lock down the room REST API.
 
 ## Hub abstraction
 
