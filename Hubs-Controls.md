@@ -167,28 +167,28 @@ You can also use the [keyboard keys](#keyboard-and-mouse-controls) listed above 
     <tr>
         <td>Move</td>
         <td>
-        Use the touchpad on your left controller to move
+        Left controller touchpad
         </td>
         <td></td>
     </tr>
     <tr>
         <td>Turn</td>
         <td>
-        Use the touchpad on your right controller to turn
+        Right controller touchpad
         </td>
         <td></td>
     </tr>
     <tr>
         <td>Move faster</td>
         <td>
-        Press the top of either touchpad to move faster
+        Press top of touchpad
         </td>
         <td></td>
     </tr>
     <tr>
         <td>Teleport</td>
         <td>
-        Trigger on either controller to teleport
+        Trigger
         </td>
         <td></td>
     </tr>
