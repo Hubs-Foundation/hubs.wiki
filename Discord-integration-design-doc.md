@@ -64,3 +64,7 @@ Note that these permissions do not require us build the component-filtering enfo
 ## Hub abstraction
 
 It seems likely that we will want to have a 1-1 internal "hub" abstraction to a guild to support these use cases and hang permissions off of, etc. But this hub abstraction will not be exposed to users.
+
+## Re-engagement
+
+When a room is bound to a channel, we should have the bot message the channel when we trigger the web push notifications (a room goes from 0 to 1 members)
