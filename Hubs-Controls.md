@@ -114,19 +114,14 @@ You can also use the keyboard keys listed above while using your Oculus Rift.
         <td>While holding an object</td>
     </tr>
     <tr>
-        <td>Draw with pen</td>
-        <td>Trigger</td>
-        <td>While holding a pen</td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
         <td>Drop pen or camera</td>
         <td>Right mouse button or Escape</td>
         <td>While holding a pen or camera</td>
+    </tr>
+    <tr>
+        <td>Draw with pen</td>
+        <td>Trigger</td>
+        <td>While holding a pen</td>
     </tr>
     <tr>
         <td>Next/previous pen color</td>
