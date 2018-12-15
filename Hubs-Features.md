@@ -78,7 +78,7 @@ take photos, share your screen or camera, use the text chat, and draw with a pen
 ![room](images/room.png)
 
 ### Moving Around
-See the [controls section](#controls) for your device below
+See the [[Hubs Controls]] page for details about your device.
 
 #### Fly Mode
 Use the "/fly" command in chat to toggle fly mode.
