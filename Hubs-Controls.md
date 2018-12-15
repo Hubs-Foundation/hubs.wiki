@@ -311,3 +311,48 @@ You can also use the [keyboard keys](#keyboard-and-mouse-controls) listed above 
         <td>While holding a camera</td>
     </tr>
 </table>
+
+## Gamepad Controls
+
+<table>
+    <tr>
+        <th>Actions</th>
+        <th>Controls</th>
+        <th>Notes</th>
+    </tr>
+    <tr>
+        <td>Movement</td>
+        <td>- Left joystick to move<br/>- Left trigger to move faster<br/>- Left/right bumper to turn</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Grab object</td>
+        <td>Right Trigger</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Spawn pen</td>
+        <td>Y</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Drop pen or camera</td>
+        <td>B</td>
+        <td>While holding a pen or camera</td>
+    </tr>
+    <tr>
+        <td>Draw with pen</td>
+        <td>Right Trigger</td>
+        <td>While holding a pen</td>
+    </tr>
+    <tr>
+        <td>Next/previous pen color</td>
+        <td>A/X</td>
+        <td>While holding a pen</td>
+    </tr>
+    <tr>
+        <td>Undo pen stroke</td>
+        <td>Y</td>
+        <td>While holding a pen</td>
+    </tr>
+</table>
