@@ -124,7 +124,7 @@ When you take a photo, it also appears in chat, where you can copy the URL or tw
 
 #### Mirror Mode
 You can toggle the camera into "mirror" mode. This changes your view on desktop to display what the camera is 
-seeing. The view will update if another user moves the camera.
+seeing.
 
 #### Focus and Track Mode
 You can also "focus" the camera or toggle it into "track" mode by clicking on respective buttons on an object. 
