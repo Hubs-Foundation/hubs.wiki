@@ -115,7 +115,7 @@ You can also use the [keyboard keys](#keyboard-and-mouse-controls) listed above 
     </tr>
     <tr>
         <td>Drop pen or camera</td>
-        <td>Right mouse button or Escape</td>
+        <td>Right mouse button</td>
         <td>While holding a pen or camera</td>
     </tr>
     <tr>
@@ -177,7 +177,7 @@ You can also use the [keyboard keys](#keyboard-and-mouse-controls) listed above 
     </tr>
     <tr>
         <td>Drop pen or camera</td>
-        <td>Right mouse button or Escape</td>
+        <td>Right mouse button</td>
         <td>While holding a pen or camera</td>
     </tr>
     <tr>
@@ -188,6 +188,66 @@ You can also use the [keyboard keys](#keyboard-and-mouse-controls) listed above 
     <tr>
         <td>Next/previous pen color</td>
         <td>Up/down on touchpad</td>
+        <td>While holding a pen</td>
+    </tr>
+    <tr>
+        <td>Change pen size</td>
+        <td>Swipe left/right on touchpad</td>
+        <td>While holding a pen</td>
+    </tr>
+    <tr>
+        <td>Undo pen stroke</td>
+        <td>Press top of touchpad</td>
+        <td>While holding a pen</td>
+    </tr>
+    <tr>
+        <td>Take photo</td>
+        <td>Trigger</td>
+        <td>While holding a camera</td>
+    </tr>
+</table>
+
+## Oculus Go and Samsung Gear VR Controls
+
+<table>
+    <tr>
+        <th>Actions</th>
+        <th>Controls</th>
+        <th>Notes</th>
+    </tr>
+    <tr>
+        <td>Movement</td>
+        <td>- Press left or right on the touchpad to turn<br/>- Trigger to teleport</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Pause mode</td>
+        <td>Press and hold the center of the touchpad on the right controller to enter pause mode</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Grab object</td>
+        <td>Trigger</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Scale object</td>
+        <td>Move both hands together or apart while holding object</td>
+        <td>While holding an object</td>
+    </tr>
+    <tr>
+        <td>Drop pen or camera</td>
+        <td>Press center of touchpad</td>
+        <td>While holding a pen or camera</td>
+    </tr>
+    <tr>
+        <td>Draw with pen</td>
+        <td>Trigger</td>
+        <td>While holding a pen</td>
+    </tr>
+    <tr>
+        <td>Next/previous pen color</td>
+        <td>Left/right on touchpad</td>
         <td>While holding a pen</td>
     </tr>
     <tr>
