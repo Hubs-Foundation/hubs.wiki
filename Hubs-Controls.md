@@ -261,3 +261,53 @@ You can also use the [keyboard keys](#keyboard-and-mouse-controls) listed above 
         <td>While holding a camera</td>
     </tr>
 </table>
+
+## Google Daydream Controls
+
+<table>
+    <tr>
+        <th>Actions</th>
+        <th>Controls</th>
+        <th>Notes</th>
+    </tr>
+    <tr>
+        <td>Movement</td>
+        <td>- Press left or right on the touchpad to turn<br/>- Press center of touchpad to teleport</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Grab object</td>
+        <td>Press center of touchpad</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Drop pen or camera</td>
+        <td>Press center of touchpad</td>
+        <td>While holding a pen or camera</td>
+    </tr>
+    <tr>
+        <td>Draw with pen</td>
+        <td>Press top of touchpad</td>
+        <td>While holding a pen</td>
+    </tr>
+    <tr>
+        <td>Next/previous pen color</td>
+        <td>Press left/right on touchpad</td>
+        <td>While holding a pen</td>
+    </tr>
+    <tr>
+        <td>Change pen size</td>
+        <td>Swipe left/right on touchpad</td>
+        <td>While holding a pen</td>
+    </tr>
+    <tr>
+        <td>Undo pen stroke</td>
+        <td>Press top of touchpad</td>
+        <td>While holding a pen</td>
+    </tr>
+    <tr>
+        <td>Take photo</td>
+        <td>Press top of touchpad</td>
+        <td>While holding a camera</td>
+    </tr>
+</table>
