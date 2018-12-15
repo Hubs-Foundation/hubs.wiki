@@ -165,9 +165,39 @@ You can also use the [keyboard keys](#keyboard-and-mouse-controls) listed above 
         <th>Notes</th>
     </tr>
     <tr>
-        <td>Movement</td>
-        <td>- Use the touchpad on your left controller to move<br/>- Use the touchpad on your right controller to turn<br/>- Press the top of either touchpad to move faster<br/>- Trigger on either controller to teleport<br/>- Press center of touchpad while holding pen to teleport</td>
+        <td>Move</td>
+        <td>
+        Use the touchpad on your left controller to move
+        </td>
         <td></td>
+    </tr>
+    <tr>
+        <td>Turn</td>
+        <td>
+        Use the touchpad on your right controller to turn
+        </td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Move faster</td>
+        <td>
+        Press the top of either touchpad to move faster
+        </td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Teleport</td>
+        <td>
+        Trigger on either controller to teleport
+        </td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Teleport</td>
+        <td>
+        Press center of touchpad
+        </td>
+        <td>While holding pen</td>
     </tr>
     <tr>
         <td>Pause mode</td>
