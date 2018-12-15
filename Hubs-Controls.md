@@ -85,7 +85,7 @@
 
 ## Oculus Touch Controls
 
-You can also use the keyboard keys listed above while using your Oculus Rift.
+You can also use the [keyboard keys](#keyboard-and-mouse-controls) listed above while using your Oculus Rift.
 
 <table>
     <tr>
@@ -136,6 +136,68 @@ You can also use the keyboard keys listed above while using your Oculus Rift.
     <tr>
         <td>Undo pen stroke</td>
         <td>B or Y button</td>
+        <td>While holding a pen</td>
+    </tr>
+    <tr>
+        <td>Take photo</td>
+        <td>Trigger</td>
+        <td>While holding a camera</td>
+    </tr>
+</table>
+
+## Vive Controls
+
+You can also use the [keyboard keys](#keyboard-and-mouse-controls) listed above while using your Vive.
+
+<table>
+    <tr>
+        <th>Actions</th>
+        <th>Controls</th>
+        <th>Notes</th>
+    </tr>
+    <tr>
+        <td>Movement</td>
+        <td>- Use the touchpad on your left controller to move<br/>- Use the touchpad on your right controller to turn<br/>- Press the top of either touchpad to move faster<br/>- Trigger on either controller to teleport<br/>- Press center of touchpad while holding pen to teleport</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Pause mode</td>
+        <td>Press and hold the center of the touchpad on the right controller to enter pause mode</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Grab object</td>
+        <td>Grip button on either controller</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Scale object</td>
+        <td>Move both hands together or apart while holding object</td>
+        <td>While holding an object</td>
+    </tr>
+    <tr>
+        <td>Drop pen or camera</td>
+        <td>Right mouse button or Escape</td>
+        <td>While holding a pen or camera</td>
+    </tr>
+    <tr>
+        <td>Draw with pen</td>
+        <td>Trigger</td>
+        <td>While holding a pen</td>
+    </tr>
+    <tr>
+        <td>Next/previous pen color</td>
+        <td>Up/down on touchpad</td>
+        <td>While holding a pen</td>
+    </tr>
+    <tr>
+        <td>Change pen size</td>
+        <td>Swipe left/right on touchpad</td>
+        <td>While holding a pen</td>
+    </tr>
+    <tr>
+        <td>Undo pen stroke</td>
+        <td>Press top of touchpad</td>
         <td>While holding a pen</td>
     </tr>
     <tr>
