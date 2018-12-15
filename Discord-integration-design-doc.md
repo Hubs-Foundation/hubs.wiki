@@ -46,7 +46,7 @@ Since the room is created via the bot command, we need a way to let the user cho
 
 - *Default scene*: There will be a global (and perhaps eventually, Hub-specific) default scene choice for new rooms.
 - *Scene selection on room load*: When the owner loads the room, if the default scene is selected, a one-time modal will pop up letting them choose a new scene.
-- *Scene changing*: The room owner will always have the ability to change the scene of the room.
+- *Scene changing*: The room owner will always have the ability to change the scene of the room. When the scene is changed, for now we can just throw up a hard modal on everyone in the room that forces them to refresh.
 
 ## Permissions + Security
 
