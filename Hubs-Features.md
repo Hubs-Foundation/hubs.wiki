@@ -118,7 +118,7 @@ The chat also lets you run special commands; Type "/help" to see a list of them.
 
 ### Using the Camera
 The camera lets you take photos of the room and adds those photos to the room as image objects. 
-When you take a photo, it also appears in chat, where you can copy the URL or tweet it with the "Share" button.
+When you take a photo, it also appears in chat, where you can copy the URL or tweet it with the share button.
 
 ![camera-photo](images/camera-photo.png)
 
