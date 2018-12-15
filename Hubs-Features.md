@@ -18,7 +18,7 @@
 	- [Muting](#muting)
 	- [Creating Objects](#creating-objects)
 	- [Moving Objects](#moving-objects)
-	- [Pausing](#pausing)
+	- [Menus](#menus)
 	- [Pinning](#pinning)
 	- [Blocking](#blocking)
 	- [Using Chat](#using-chat)
@@ -96,18 +96,18 @@ You can add a video with the "Create Object" button or by pasting or dragging an
 ### Moving Objects
 You can move, rotate and scale objects freely in the room.
 
-### Pausing
-The pause button toggles pause mode. It pauses other users (they stop moving, from your point of view) and lets you 
-block others and remove, pin and perform other actions on objects. You can still speak with other users in pause mode.
+### Menus
+The pause button toggles menus on objects and avatars that let you perform various actions such as block users and 
+removing and pinning objects.
 
 ![object-actions](images/object-actions.png)
 
 ### Pinning
 By default, objects disappear when their owners (the person that last touched them) leaves the room. 
-If you would like an object to stay in the room permanently, you can click on the "pin" button in pause mode.
+If you would like an object to stay in the room permanently, you can click on the "pin" button in object [menus](#menus).
 
 ### Blocking
-In pause mode, a "block" button appears on each user's avatar. You can click on this button to block the user. 
+Click on the "block" button in the avatar [menu](#menus) to block a user.
 When you block a user, they disappear from your view and you stop receiving their audio. Other users can still see
 users that you choose to block.
 
@@ -135,7 +135,7 @@ The pen lets you draw in 3D space. You can also change the pen's size and color 
 
 ### Sharing Your Screen or Phone/Web Cam
 You can share your desktop screen, webcam or phone camera with users in the room. The shared media will appear like a 
-video in the room. You can remove the shared media in pause mode.
+video in the room. You can remove the shared media in the object's [menu](#menus).
 
 ## Controls
 See the [[Hubs Controls]] page for details about your device.

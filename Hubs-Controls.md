@@ -69,8 +69,8 @@ https://magnetikonline.github.io/markdown-toc-generate/ to generate a table of c
         <td></td>
     </tr>
     <tr>
-        <td>Pause mode</td>
-        <td>Hold down Space to enter pause mode</td>
+        <td>Show menus</td>
+        <td>Hold Space</td>
         <td></td>
     </tr>
     <tr>
@@ -151,8 +151,8 @@ You can also use the [keyboard keys](#keyboard-and-mouse-controls) listed above 
         <td></td>
     </tr>
     <tr>
-        <td>Pause mode</td>
-        <td>Hold down A or X on your controller or Space on your keyboard to enter pause mode</td>
+        <td>Show menus</td>
+        <td>Hold A or X</td>
         <td></td>
     </tr>
     <tr>
@@ -243,8 +243,8 @@ You can also use the [keyboard keys](#keyboard-and-mouse-controls) listed above 
         <td>While holding pen</td>
     </tr>
     <tr>
-        <td>Pause mode</td>
-        <td>Press and hold the center of the touchpad on the right controller to enter pause mode</td>
+        <td>Show menus</td>
+        <td>Press and hold center of touchpad on right controller</td>
         <td></td>
     </tr>
     <tr>
@@ -308,8 +308,8 @@ You can also use the [keyboard keys](#keyboard-and-mouse-controls) listed above 
         <td></td>
     </tr>
     <tr>
-        <td>Pause mode</td>
-        <td>Press and hold the center of the touchpad on the right controller to enter pause mode</td>
+        <td>Show menus</td>
+        <td>Press and hold center of touchpad on right controller</td>
         <td></td>
     </tr>
     <tr>
