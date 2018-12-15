@@ -231,11 +231,6 @@ You can also use the [keyboard keys](#keyboard-and-mouse-controls) listed above 
         <td></td>
     </tr>
     <tr>
-        <td>Scale object</td>
-        <td>Move both hands together or apart while holding object</td>
-        <td>While holding an object</td>
-    </tr>
-    <tr>
         <td>Drop pen or camera</td>
         <td>Press center of touchpad</td>
         <td>While holding a pen or camera</td>
