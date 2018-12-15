@@ -1,18 +1,18 @@
 ## OAuth integration
 
-Logging in via an OAuth provider will create an account for that user if that browser is not cookied. Account can now be in one of three states:
+Logging in via an OAuth provider will create an account for that user if that browser is not cookied. If cookied it will add the new identity to their existing account. Account can now be in one of three states:
 
 A. Authenticatable via email
 B. Authenticatable via one or more OAuth providers (eg Discord or Slack)
 C. Authenticatable via both email and one or more OAuth providers
 
-A room can now have an optional OAuth provider. For example, if a room is marked as requiring a Discord identity then you will have to hop through OAuth for discord before the page will load. When in a room bound to a specific OAuth identity provider, the user will be disallowed from changing their display name in that room -- they will be forced to use the display name from the OAuth provider. (They can however skin their avatar etc however they want.)
-
 Pinning will be disallowed unless you have an email address associated with the account. So now if you come in from Discord you won't be able to pin unless you add your email address to your account. This is so we have a fallback way to let the user log in if they lose their Discord account, etc.
+
+A room can now have an optional forced identity provider. For example, if a room is marked as requiring a Discord identity then you will have to be logged in with an account that has a Discord identity before loading the room page. When in a room bound to a specific OAuth identity provider, the user will be disallowed from changing their display name in that room -- they will be forced to use the display name from the OAuth provider. (They can however skin their avatar etc however they want.)
 
 ## Room ownership
 
-A room will now have an optional owner account id. Rooms created with the Discord integration will (as described below) always have an owner.
+A room will now have an optional owner account id. Rooms created with the Discord integration will (as described below) always have an owner. This concept is needed for security enforcement.
 
 ## Room binding semantics
 
