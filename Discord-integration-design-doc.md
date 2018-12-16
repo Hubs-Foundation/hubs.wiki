@@ -81,4 +81,4 @@ When a room is bound to a channel, we should have the bot message the channel wh
 
 When a user has chosen "Notify me when others are here" then we should ping them a DM on Discord not send them a Web Push notification.
 
-Ideally when you install the bot, there should be a default channel it creates with a perma-room, so users can discover that channel to learn about the /room command.
+Ideally when you install the bot, there should be a default channel it creates with a perma-room (perhaps the admin chooses to opt out or change the name -- default that comes to mind is `#hangout`), so users can discover that channel to learn about the /room command.
