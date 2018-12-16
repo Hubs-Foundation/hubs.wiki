@@ -65,6 +65,15 @@ Note that these permissions do not require us build the component-filtering enfo
 
 It seems likely that we will want to have a 1-1 internal "hub" abstraction to a guild to support these use cases and hang permissions off of, etc. But this hub abstraction will not be exposed to users.
 
-## Re-engagement
+## Retention Features
 
 When a room is bound to a channel, we should have the bot message the channel when we trigger the web push notifications (a room goes from 0 to 1 members)
+
+## Engagement Features
+
+It seems likely these features will potentially be very useful for the Discord community hangout/meetup case:
+
+- Avatar skinning
+- Content search (Sketchfab/Poly/YouTube/Giphy)
+- Video and volume controls
+- Sticky zones
