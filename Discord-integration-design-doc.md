@@ -73,6 +73,7 @@ It seems likely these features will potentially be very useful for the Discord c
 - Content search (Sketchfab/Poly/YouTube/Giphy)
 - Video and volume controls
 - Sticky zones
+- Basic FTUE tutorial/checklist
 
 ## Retention + Discovery Features
 
