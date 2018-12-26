@@ -7,6 +7,7 @@ https://magnetikonline.github.io/markdown-toc-generate/ to generate a table of c
 - [Keyboard and Mouse Controls](#keyboard-and-mouse-controls)
 - [Oculus Touch Controls](#oculus-touch-controls)
 - [Vive Controls](#vive-controls)
+- [Windows Mixed Reality Controls](#windows-mixed-reality-controls)
 - [Oculus Go and Samsung Gear VR Controls](#oculus-go-and-samsung-gear-vr-controls)
 - [Google Daydream Controls](#google-daydream-controls)
 - [Gamepad Controls](#gamepad-controls)
@@ -304,6 +305,87 @@ You can also use the [keyboard keys](#keyboard-and-mouse-controls) listed above 
     </tr>
 </table>
 
+## Windows Mixed Reality Controls
+
+You can also use the [keyboard keys](#keyboard-and-mouse-controls) listed above while using your Windows Mixed Reality headset.
+
+<table>
+    <tr>
+        <th>Actions</th>
+        <th>Controls</th>
+        <th>Context</th>
+    </tr>
+    <tr>
+        <td>Move</td>
+        <td>        Left controller joystick</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Turn</td>
+        <td>        Right controller joystick</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Move faster</td>
+        <td>Trigger</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Teleport</td>
+        <td>Right controller joystick up</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Show menus</td>
+        <td>Press and hold center of touchpad on left or right controller</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Press button</td>
+        <td>Trigger</td>
+        <td>While cursor is on button</td>
+    </tr>
+    <tr>
+        <td>Grab object</td>
+        <td>Grip button on either controller</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Scale object</td>
+        <td>Move both hands together or apart while holding object</td>
+        <td>While holding an object</td>
+    </tr>
+    <tr>
+        <td>Move object closer/away</td>
+        <td>Press bottom/top of touchpad on right controller</td>
+        <td>While holding an object with cursor</td>
+    </tr>
+    <tr>
+        <td>Draw with pen</td>
+        <td>Trigger</td>
+        <td>While holding a pen</td>
+    </tr>
+    <tr>
+        <td>Next/previous pen color</td>
+        <td>Press right/left on touchpad</td>
+        <td>While holding a pen</td>
+    </tr>
+    <tr>
+        <td>Change pen size</td>
+        <td>Swipe up/down on touchpad</td>
+        <td>While holding a pen</td>
+    </tr>
+    <tr>
+        <td>Undo pen stroke</td>
+        <td>Press center of touchpad</td>
+        <td>While holding a pen</td>
+    </tr>
+    <tr>
+        <td>Take photo</td>
+        <td>Trigger</td>
+        <td>While holding a camera</td>
+    </tr>
+</table>
 ## Oculus Go and Samsung Gear VR Controls
 
 <table>
