@@ -386,6 +386,7 @@ You can also use the [keyboard keys](#keyboard-and-mouse-controls) listed above 
         <td>While holding a camera</td>
     </tr>
 </table>
+
 ## Oculus Go and Samsung Gear VR Controls
 
 <table>
