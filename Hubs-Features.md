@@ -16,7 +16,7 @@
 		- [Fly Mode](#fly-mode)
 		- [Growing and Shrinking](#growing-and-shrinking)
 	- [Muting](#muting)
-	- [Creating Objects](#creating-objects)
+	- [Adding video, audio, 3D models and images](#adding-video-audio-3d-models-and-images)
 	- [Moving Objects](#moving-objects)
 	- [Menus](#menus)
 	- [Pinning](#pinning)
@@ -89,9 +89,9 @@ Use the "/grow" and "/shrink" commands in chat to change the size of your avatar
 ### Muting
 Click on the microphone icon to mute yourself.
 
-### Creating Objects
-You can add a variety of objects to Hubs rooms. We support 3d models, images, videos and PDFs from almost anywhere on the web. 
-You can add a video with the "Create Object" button or by pasting or dragging and dropping a URL onto the room.
+### Adding video, audio, 3D models and images
+You can add a variety of objects to Hubs rooms. We support 3D models, images, videos and PDFs from almost anywhere on the web including SketchFab, Google Poly, YouTube, Twitter, Twitch, Crunchyroll, and more.
+You can add media with the "Create Object" button or by pasting or dragging and dropping a URL onto the room.
 
 ### Moving Objects
 You can move, rotate and scale objects freely in the room.
