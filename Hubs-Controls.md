@@ -120,6 +120,11 @@ https://magnetikonline.github.io/markdown-toc-generate/ to generate a table of c
         <td>While holding a camera</td>
     </tr>
     <tr>
+        <td>Increase/decrease media volume</td>
+        <td>Mouse wheel</td>
+        <td>While hovering over media</td>
+    </tr>
+    <tr>
         <td>Exit camera mirror mode</td>
         <td>Escape</td>
         <td></td>
@@ -200,6 +205,11 @@ You can also use the [keyboard keys](#keyboard-and-mouse-controls) listed above 
         <td>Take photo</td>
         <td>Trigger</td>
         <td>While holding a camera</td>
+    </tr>
+    <tr>
+        <td>Increase/decrease media volume</td>
+        <td>Up/down on right thumbstick</td>
+        <td>While hovering over media</td>
     </tr>
 </table>
 
@@ -292,6 +302,11 @@ You can also use the [keyboard keys](#keyboard-and-mouse-controls) listed above 
         <td>Take photo</td>
         <td>Trigger</td>
         <td>While holding a camera</td>
+    </tr>
+    <tr>
+        <td>Increase/decrease media volume</td>
+        <td>Press up/down on right touchpad</td>
+        <td>While hovering over media</td>
     </tr>
 </table>
 
@@ -440,6 +455,11 @@ You can also use the [keyboard keys](#keyboard-and-mouse-controls) listed above 
         <td>Trigger</td>
         <td>While holding a camera</td>
     </tr>
+    <tr>
+        <td>Increase/decrease media volume</td>
+        <td>Scroll up/down on touchpad</td>
+        <td>While hovering over media</td>
+    </tr>
 </table>
 
 ## Google Daydream Controls
@@ -505,6 +525,11 @@ You can also use the [keyboard keys](#keyboard-and-mouse-controls) listed above 
         <td>Press top of touchpad</td>
         <td>While holding a camera</td>
     </tr>
+    <tr>
+        <td>Increase/decrease media volume</td>
+        <td>Scroll up/down on touchpad</td>
+        <td>While hovering over media</td>
+    </tr>
 </table>
 
 ## Gamepad Controls
@@ -566,3 +591,4 @@ You can also use the [keyboard keys](#keyboard-and-mouse-controls) listed above 
         <td>While holding a pen</td>
     </tr>
 </table>
+
