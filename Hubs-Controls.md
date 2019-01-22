@@ -177,11 +177,6 @@ You can also use the [keyboard keys](#keyboard-and-mouse-controls) listed above 
         <td>While holding an object with cursor</td>
     </tr>
     <tr>
-        <td>Drop pen or camera</td>
-        <td>Right mouse button</td>
-        <td>While holding a pen or camera</td>
-    </tr>
-    <tr>
         <td>Draw with pen</td>
         <td>Trigger</td>
         <td>While holding a pen</td>
@@ -272,11 +267,6 @@ You can also use the [keyboard keys](#keyboard-and-mouse-controls) listed above 
         <td>Move object closer/away</td>
         <td>Swipe up/down on right touchpad</td>
         <td>While holding an object with cursor</td>
-    </tr>
-    <tr>
-        <td>Drop pen or camera</td>
-        <td>Right mouse button</td>
-        <td>While holding a pen or camera</td>
     </tr>
     <tr>
         <td>Draw with pen</td>
