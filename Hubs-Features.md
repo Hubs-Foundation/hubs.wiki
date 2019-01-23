@@ -90,7 +90,7 @@ Use the "/grow" and "/shrink" commands in chat to change the size of your avatar
 Click on the microphone icon to mute yourself.
 
 ### Adding video, audio, 3D models and images
-You can add a variety of objects to Hubs rooms. We support 3D models, images, videos and PDFs from almost anywhere on the web including SketchFab, Google Poly, YouTube, Twitter, Twitch, Crunchyroll, and more.
+You can add a variety of objects to Hubs rooms. We support 3D models, images, videos and PDFs from almost anywhere on the web including SketchFab, Google Poly, SoundCloud, YouTube, Twitter, Twitch, Crunchyroll, and more.
 You can add media with the "Create Object" button or by pasting or dragging and dropping a URL onto the room.
 
 ### Moving Objects
@@ -139,4 +139,3 @@ video in the room. You can remove the shared media in the object's [menu](#menus
 
 ## Controls
 See the [[Hubs Controls]] page for details about your device.
-
