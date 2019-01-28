@@ -100,7 +100,7 @@ You can move, rotate and scale objects freely in the room.
 The pause button toggles menus on objects and avatars that let you perform various actions such as blocking users and 
 removing, rotating and pinning objects.
 
-![object-actions](images/object-actions.png)
+![object-menus](images/object-menus.png)
 
 ### Pinning
 By default, objects disappear when their owners (the person that last touched them) leaves the room. 
