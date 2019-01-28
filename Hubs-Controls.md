@@ -40,6 +40,11 @@ https://magnetikonline.github.io/markdown-toc-generate/ to generate a table of c
         <td>Tap on the pen button</td>
         <td></td>
     </tr>
+    <tr>
+        <td>Rotate object</td>
+        <td>Drag finger</td>
+        <td>After pressing and holding the "rotate" button in the object's menu</td>
+    </tr>
 </table>
 
 ## Keyboard and Mouse Controls
