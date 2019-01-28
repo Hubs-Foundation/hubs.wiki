@@ -98,7 +98,7 @@ You can move, rotate and scale objects freely in the room.
 
 ### Menus
 The pause button toggles menus on objects and avatars that let you perform various actions such as blocking users and 
-removing and pinning objects.
+removing, rotating and pinning objects.
 
 ![object-actions](images/object-actions.png)
 
