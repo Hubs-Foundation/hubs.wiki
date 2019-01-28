@@ -85,6 +85,11 @@ https://magnetikonline.github.io/markdown-toc-generate/ to generate a table of c
         <td></td>
     </tr>
     <tr>
+        <td>Rotate object</td>
+        <td>Move mouse</td>
+        <td>After pressing and holding the "rotate" button in the object's menu</td>
+    </tr>
+    <tr>
         <td>Scale object</td>
         <td>Shift + Mouse wheel</td>
         <td>While holding an object</td>
@@ -165,6 +170,11 @@ You can also use the [keyboard keys](#keyboard-and-mouse-controls) listed above 
         <td>Show menus</td>
         <td>Hold A or X</td>
         <td></td>
+    </tr>
+    <tr>
+        <td>Rotate object</td>
+        <td>Rotate controller</td>
+        <td>After pressing and holding the "rotate" button in the object's menu</td>
     </tr>
     <tr>
         <td>Grab object</td>
@@ -264,6 +274,11 @@ You can also use the [keyboard keys](#keyboard-and-mouse-controls) listed above 
         <td></td>
     </tr>
     <tr>
+        <td>Rotate object</td>
+        <td>Rotate controller</td>
+        <td>After pressing and holding the "rotate" button in the object's menu</td>
+    </tr>
+    <tr>
         <td>Grab object</td>
         <td>Grip button on either controller</td>
         <td></td>
@@ -349,6 +364,11 @@ You can also use the [keyboard keys](#keyboard-and-mouse-controls) listed above 
         <td>Press button</td>
         <td>Trigger</td>
         <td>While cursor is on button</td>
+    </tr>
+    <tr>
+        <td>Rotate object</td>
+        <td>Rotate controller</td>
+        <td>After pressing and holding the "rotate" button in the object's menu</td>
     </tr>
     <tr>
         <td>Grab object</td>
@@ -486,6 +506,11 @@ You can also use the [keyboard keys](#keyboard-and-mouse-controls) listed above 
         <td></td>
     </tr>
     <tr>
+        <td>Rotate object</td>
+        <td>Rotate controller</td>
+        <td>After pressing and holding the "rotate" button in the object's menu</td>
+    </tr>
+    <tr>
         <td>Move object closer/away</td>
         <td>Swipe up/down on touchpad</td>
         <td>While holding an object</td>
@@ -559,6 +584,11 @@ You can also use the [keyboard keys](#keyboard-and-mouse-controls) listed above 
         <td>Grab object</td>
         <td>Right Trigger</td>
         <td></td>
+    </tr>
+    <tr>
+        <td>Rotate object</td>
+        <td>Move cursor</td>
+        <td>After pressing and holding the "rotate" button in the object's menu</td>
     </tr>
     <tr>
         <td>Move object closer/away</td>
