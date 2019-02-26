@@ -45,6 +45,11 @@ https://magnetikonline.github.io/markdown-toc-generate/ to generate a table of c
         <td>Drag finger</td>
         <td>After pressing and holding the "rotate" button in the object's menu</td>
     </tr>
+    <tr>
+        <td>Toggle menus</td>
+        <td>Two-fingered tap</td>
+        <td></td>
+    </tr>
 </table>
 
 ## Keyboard and Mouse Controls
@@ -77,6 +82,11 @@ https://magnetikonline.github.io/markdown-toc-generate/ to generate a table of c
     <tr>
         <td>Show menus</td>
         <td>Hold Space</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Toggle menus</td>
+        <td>Tab</td>
         <td></td>
     </tr>
     <tr>
