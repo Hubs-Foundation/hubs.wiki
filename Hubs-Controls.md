@@ -155,8 +155,13 @@ https://magnetikonline.github.io/markdown-toc-generate/ to generate a table of c
         <td></td>
     </tr>
     <tr>
+        <td>Spawn from Chat</td>
+        <td>Ctrl-Enter</td>
+        <td>While typing into chat box</td>
+    </tr>
+    <tr>
         <td>I'm Feeling Lucky</td>
-        <td>Shift-Ctrl-Enter</td>
+        <td>Ctrl-Enter</td>
         <td>While searching content</td>
     </tr>
 </table>
