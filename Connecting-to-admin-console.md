@@ -4,7 +4,8 @@
 - Make sure your account has had the admin bit flipped. To do so, contact a team member with your account ID which can be found in the Javascript console when loading a Hubs room in the line that says with "Logged into account <ACCOUNT_ID>"
 - Clone out the [Hubs Ops](http://github.com/mozilla/hubs-ops) repo somewhere
 - Make sure you have a working copy of [Hubs](http://github.com/mozilla/hubs) running locally (see the README)
-- Add "hubs.local" as a pointer to localhost (or your local VM running Hubs) in your hosts file. On Windows this is in `C:\windows\system32\drivers\etc\hosts` -- make sure https://hubs.local:8080 works.
+- Add "hubs.local" as a local host entry pointing to 127.0.0.1 (or your local VM IP running Hubs on an exposed port, eg 127.0.1.1) in your local hosts file. On Windows this is in `C:\windows\system32\drivers\etc\hosts` on UNIX typically `/etc/hosts`
+- Make sure Hubs loads properly at https://hubs.local:8080
 
 ## Using admin console
 
