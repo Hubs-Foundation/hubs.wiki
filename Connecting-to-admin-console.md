@@ -1,6 +1,7 @@
 ## Setup
 
 - Make sure you have the 2FA token set up
+- Make sure you have the SSH key saved and passphrased with a unique, strong passphrase
 - Make sure your account has had the admin bit flipped. To do so, contact a team member with your account ID which can be found in the Javascript console when loading a Hubs room in the line that says with "Logged into account <ACCOUNT_ID>"
 - Clone out the [Hubs Ops](http://github.com/mozilla/hubs-ops) repo somewhere
 - Make sure you have a working copy of [Hubs](http://github.com/mozilla/hubs) running locally (see the README)
