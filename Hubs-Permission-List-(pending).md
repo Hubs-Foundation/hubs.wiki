@@ -1,33 +1,33 @@
 Hub level permissions
 
-Manage hub - A 
-Manage categories - A
-Manage rooms - A
-Manage roles - A
-Mute users - B
-Create invites - A
+* Manage hub - A 
+* Manage categories - A
+* Manage rooms - A
+* Manage roles - A
+* Mute users - B
+* Create invites - A
 
 Category level permissions
 
-List rooms - A
+* List rooms - A
 
 Category & Room level permissions
 
-Spawn media - B
-Spawn camera/take photos - B
-Spawn drawing - B
-Upload files - A
-Pin/unpin my objects - A
-Pin/unpin any object - A
-Remove any objects - B
-Control any pinned objects (Video player, pagination) - B
-Manipulate any pinned objects (Move/Rotate/Scale) - B
-Send chat messages - A
-Enter room (spawn avatar, create outgoing data channel) - A, B, C
-View room (join janus server) - C
-Manage room - A
-Kick users - C
-Ban users - C, A
+* Spawn media - B
+* Spawn camera/take photos - B
+* Spawn drawing - B
+* Upload files - A
+* Pin/unpin my objects - A
+* Pin/unpin any object - A
+* Remove any objects - B
+* Control any pinned objects (Video player, pagination) - B
+* Manipulate any pinned objects (Move/Rotate/Scale) - B
+* Send chat messages - A
+* Enter room (spawn avatar, create outgoing data channel) - A, B, C
+* View room (join janus server) - C
+* Manage room - A
+* Kick users - C
+* Ban users - C, A
 
 Kicking & muting of users is always allowed by the creator of a room.
 
@@ -35,9 +35,9 @@ Kicking & muting of users is always allowed by the creator of a room.
 
 Mechanisms
 
-A - API operations or Hub channel operation gate
-B - Reticulum NAF packet component filtering
-C - Signed Janus connection token + Janus API
+* A - API operations or Hub channel operation gate
+* B - Reticulum NAF packet component filtering
+* C - Signed Janus connection token + Janus API
 
 --
 
