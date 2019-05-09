@@ -1,3 +1,7 @@
+This design document has been updated and [moved to the Discord Bot repo](https://github.com/MozillaReality/hubs-discord-bot/wiki/Discord-Bot-Design-Document). It will be removed from this wiki on 5/31/2019.
+***
+
+
 ## OAuth integration
 
 Logging in via an OAuth provider will create an account for that user if that browser is not cookied. If cookied it will add the new identity to their existing account. Account can now be in one of three states:
