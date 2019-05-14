@@ -7,6 +7,7 @@
 - [[Hubs Permission List (pending)]]
 
 # Hubs Ops & Admin
+- [[Hubs system overview]]
 - [[Connecting to admin console]]
 - [[Dev testing hub sids]]
 - [[Local Ubuntu VM Setup]]
