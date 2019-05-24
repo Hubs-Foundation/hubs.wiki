@@ -597,7 +597,7 @@ You can also use the [keyboard keys](#keyboard-and-mouse-controls) listed above 
     </tr>
     <tr>
         <td>Move</td>
-        <td>Left joystick</td>
+        <td>Left thumbstick</td>
         <td></td>
     </tr>
     <tr>
@@ -607,7 +607,22 @@ You can also use the [keyboard keys](#keyboard-and-mouse-controls) listed above 
     </tr>
     <tr>
         <td>Turn</td>
-        <td>Left/right bumper</td>
+        <td>Left/right bumper. Right thumbstick</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Show menus</td>
+        <td>Hold Up on D-pad</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Toggle menus</td>
+        <td>Start/Menu button</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Teleport</td>
+        <td>A</td>
         <td></td>
     </tr>
     <tr>
@@ -631,9 +646,9 @@ You can also use the [keyboard keys](#keyboard-and-mouse-controls) listed above 
         <td></td>
     </tr>
     <tr>
-        <td>Drop pen or camera</td>
+        <td>Drop pen</td>
         <td>B</td>
-        <td>While holding a pen or camera</td>
+        <td>While holding a pen</td>
     </tr>
     <tr>
         <td>Draw with pen</td>
@@ -651,4 +666,3 @@ You can also use the [keyboard keys](#keyboard-and-mouse-controls) listed above 
         <td>While holding a pen</td>
     </tr>
 </table>
-
