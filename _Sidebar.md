@@ -3,7 +3,7 @@
 - [[Hubs Controls]]
 
 # Hubs Design Documents
-- [[Discord integration design doc]]
+- [Discord integration design doc](https://github.com/MozillaReality/hubs-discord-bot/wiki/Discord-Bot-Design-Document)
 - [[Hubs Permission List (pending)]]
 
 # Hubs Ops & Admin
