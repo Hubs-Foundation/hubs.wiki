@@ -1,6 +1,7 @@
 # Hubs User Guides
 - [[Hubs Features]]
 - [[Hubs Controls]]
+- [Hubs FAQs](https://github.com/mozilla/hubs/wiki/Frequently-Asked-Questions)
 
 # Hubs Design Documents
 - [Discord integration design doc](https://github.com/MozillaReality/hubs-discord-bot/wiki/Discord-Bot-Design-Document)
