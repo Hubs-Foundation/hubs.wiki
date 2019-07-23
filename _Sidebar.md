@@ -1,6 +1,7 @@
 # Hubs User Guides
 - [[Hubs Features]]
 - [[Hubs Controls]]
+- [[Moderating Rooms]]
 - [Hubs FAQs](https://github.com/mozilla/hubs/wiki/Frequently-Asked-Questions)
 
 # Hubs Design Documents
