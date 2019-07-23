@@ -11,3 +11,6 @@ You can kick a user from a room, which will also remove all of their non-pinned 
 
 ### Discord Authentication 
 You can link a Hubs room to a channel in a Discord server and have your server members join with their Discord accounts. Banning a user from your server or removing them from the channel will prevent them from being able to re-join the linked Hubs room, even if that user still has the link to the room. You can learn more about the Hubs Discord bot [here](https://hubs.mozilla.com/discord). 
+
+### Promoting Room Moderators
+When in a room with other trusted users, the room owner can promote other users to also have moderation permissions. Promoted moderators will have all of the same permissions as a room owner. It is important to ensure that users who are promoted to moderator are trusted parties, as they will have additional abilities to rename, change scenes, and close the room. To promote other users to moderators, select the user from the user list and click the 'Promote' button. Users need to be signed in to be promoted to moderators.
