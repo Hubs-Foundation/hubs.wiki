@@ -80,8 +80,13 @@ https://magnetikonline.github.io/markdown-toc-generate/ to generate a table of c
         <td></td>
     </tr>
     <tr>
-        <td>Show menus</td>
+        <td>Show object menus</td>
         <td>Hold Space</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Toggle 2D menus</td>
+        <td>Tilde key</td>
         <td></td>
     </tr>
     <tr>
