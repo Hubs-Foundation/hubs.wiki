@@ -12,10 +12,13 @@
 
 To connect and use the admin console:
 
-- In the `hubs-ops` repo, run the `bin/tunnel_postgrest_prod.sh` script to open an SSL tunnel to PostgREST. You'll be prompted for a 2fa token.
+If you are using putty:
+  - Connect using the putty configuration and enter the verification code from your phone
 
-- Once tunneled, hit `https://hubs.local:3000` in your browser and accept the certificate. (This is unverified TLS over a secure SSL tunnel, so it is reasonably safe to do so.) If you are paranoid, you'll want to make sure the SSL tunnel was opened successfully on port 3000 in the previous step, SSH will complain about a port already being is use if it failed to bind to the port. Once you've accepted the cert you should see a JSON blob responds describing the PostgREST service instance.
+If you are using command line tools:
+  - In the `hubs-ops` repo, run the `bin/tunnel_postgrest_prod.sh` script to open an SSL tunnel to PostgREST. You'll be prompted for a 2fa token.
+
+- Once tunneled, hit `https://hubs.local:3000` in your browser and accept the certificate. (This is unverified TLS over a secure SSL tunnel, so it is reasonably safe to do so.)
+  - If you are paranoid, you'll want to make sure the SSL tunnel was opened successfully on port 3000 in the previous step, SSH will complain about a port already being is use if it failed to bind to the port. Once you've accepted the cert you should see a JSON blob responds describing the PostgREST service instance.
 
 - Once that works, simply hit https://hubs.mozilla.com/admin in another tab when logged into your administrator account.
-
-- If you are ever gated on a login dialog, just fill anything in for username/password and submit. Your credentials from Hubs will be used regardless, and your secured connection to the server is over a private, 2fa-gated SSL tunnel -- the login dialog is just an unused UI flow.
