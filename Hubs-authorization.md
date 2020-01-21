@@ -14,6 +14,8 @@ would mean that scene-owned assets would never be controllable by users.
 One confusing bit is for videos:
   - For unpinned videos, all actions are both authorized and visible in the UI regardless of permissions
   - For pinned videos:
-    - Play/pause are unauthorized, because that would reflect the pin state
-    - Seeking is authorized, because to do otherwise would prevent an arbitrary timekeeper
-    - However, by convention, we disable the seeking controls after https://github.com/mozilla/hubs/pull/2064 to make pinning effectively be a soft contract that discouages seeking by non-privileged users
+    - Play/pause are unauthorized for members without pin permission, because that would impact the pin state
+    - Seeking is always authorized, because to do otherwise would prevent an arbitrary timekeeper
+    - However, by convention, we disable the seeking controls (after https://github.com/mozilla/hubs/pull/2064) to make pinning effectively be a soft contract that discouages seeking by non-privileged users
+
+Similarly, PDFs will be permitted to be paged by anyone if unpinned, but not pagable if pinned by members without pin permissions.
