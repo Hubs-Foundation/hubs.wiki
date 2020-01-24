@@ -75,6 +75,11 @@ https://magnetikonline.github.io/markdown-toc-generate/ to generate a table of c
         <td></td>
     </tr>
     <tr>
+        <td>Focus on Object</td>
+        <td>Right mouse button</td>
+        <td>While pointing at object</td>
+    </tr>
+    <tr>
         <td>Move faster</td>
         <td>Shift</td>
         <td></td>
@@ -118,6 +123,11 @@ https://magnetikonline.github.io/markdown-toc-generate/ to generate a table of c
         <td>Move object closer/away</td>
         <td>Mouse wheel</td>
         <td>While holding an object</td>
+    </tr>
+    <tr>
+        <td>Toggle Fly Mode</td>
+        <td>G</td>
+        <td></td>
     </tr>
     <tr>
         <td>Drop pen or camera</td>
