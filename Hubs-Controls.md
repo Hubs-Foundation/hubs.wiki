@@ -212,6 +212,11 @@ You can also use the [keyboard keys](#keyboard-and-mouse-controls) listed above 
         <td></td>
     </tr>
     <tr>
+        <td>Toggle Fly Mode</td>
+        <td>Press right stick</td>
+        <td></td>
+    </tr>
+    <tr>
         <td>Show menus</td>
         <td>Hold A or X</td>
         <td></td>
