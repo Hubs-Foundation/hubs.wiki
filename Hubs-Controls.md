@@ -213,7 +213,7 @@ You can also use the [keyboard keys](#keyboard-and-mouse-controls) listed above 
     </tr>
     <tr>
         <td>Toggle Fly Mode</td>
-        <td>Press right stick</td>
+        <td>Press right thumbstick</td>
         <td></td>
     </tr>
     <tr>
