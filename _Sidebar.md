@@ -5,7 +5,7 @@
 - [Hubs FAQs](https://github.com/mozilla/hubs/wiki/Frequently-Asked-Questions)
 
 # Hubs Design Documents
-- [Discord integration design doc](https://github.com/MozillaReality/hubs-discord-bot/wiki/Discord-Bot-Design-Document)
+- [Discord integration design doc](https://github.com/Hubs-Foundation/hubs-discord-bot/wiki/Discord-Bot-Design-Document)
 - [[Hubs Permission List (pending)]]
 
 # Hubs Ops & Admin
