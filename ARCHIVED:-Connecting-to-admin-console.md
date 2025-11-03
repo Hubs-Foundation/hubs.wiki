@@ -1,3 +1,5 @@
+**Note: this page is very old and no longer reflects the current state of things.**
+
 ## Setup
 
 - Make sure you have the 2FA token set up
