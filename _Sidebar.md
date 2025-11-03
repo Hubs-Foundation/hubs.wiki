@@ -9,7 +9,6 @@
 
 # Hubs Ops & Admin
 - [[Hubs system overview]]
-- [[Connecting to admin console]]
 - [[Dev testing hub sids]]
 - [[Local Ubuntu VM Setup]]
 
@@ -19,4 +18,5 @@
 ## Hubs Design Documents
 - [[ARCHIVED: Hubs Permission List (pending)]]
 ## Hubs Ops & Admin
+- [[ARCHIVED: Connecting to admin console]]
 - [[ARCHIVED: Running Hubs on AWS Cloud 9]]
