@@ -16,6 +16,6 @@ One confusing bit is for videos:
   - For pinned videos:
     - Play/pause are unauthorized for members without pin permission, because that would impact the pin state
     - Seeking is always authorized, because to do otherwise would prevent an arbitrary timekeeper
-    - However, by convention, we disable the seeking controls (after https://github.com/mozilla/hubs/pull/2064) to make pinning effectively be a soft contract that discouages seeking by non-privileged users
+    - However, by convention, we disable the seeking controls (after https://github.com/Hubs-Foundation/hubs/pull/2064) to make pinning effectively be a soft contract that discouages seeking by non-privileged users
 
 Similarly, PDFs will be permitted to be paged by anyone if unpinned, but not pagable if pinned by members without pin permissions.
