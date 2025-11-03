@@ -6,7 +6,6 @@
 
 # Hubs Design Documents
 - [Discord integration design doc](https://github.com/Hubs-Foundation/hubs-discord-bot/wiki/Discord-Bot-Design-Document)
-- [[Hubs Permission List (pending)]]
 
 # Hubs Ops & Admin
 - [[Hubs system overview]]
@@ -17,5 +16,7 @@
 - [[GitHub Workflows]]
 
 # ARCHIVE
+## Hubs Design Documents
+- [[ARCHIVED: Hubs Permission List (pending)]]
 ## Hubs Ops & Admin
 - [[ARCHIVED: Running Hubs on AWS Cloud 9]]
