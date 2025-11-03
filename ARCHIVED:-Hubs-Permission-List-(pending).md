@@ -1,3 +1,5 @@
+**Note: this page is very old and no longer reflects the current state of things.**
+
 Hub level permissions
 
 * Manage hub - A 
