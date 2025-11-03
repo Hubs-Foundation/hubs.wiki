@@ -18,4 +18,4 @@
 
 # ARCHIVE
 ## Hubs Ops & Admin
-- [[Running Hubs on AWS Cloud 9]]
+- [[ARCHIVED: Running Hubs on AWS Cloud 9]]
