@@ -1,3 +1,5 @@
+**Note: this page is very old and no longer reflects the current state of things.**
+
 This document aims to serve as a place to share our most-up-to-date thinking on our H1 (January - June) 2021 product roadmap with the community. Please note that work is subject to change - our team works in an agile fashion, which means that new information might change our priorities and we could end up adjusting accordingly. 
 
 # In Progress
