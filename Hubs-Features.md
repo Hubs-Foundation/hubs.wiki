@@ -32,7 +32,7 @@
 ## Scenes
 
 ### Scene Browser
-Hubs currently has five built-in scenes for you to choose from. If you're an advanced user, you can also create your own custom scene, either using [Spoke](https://hubs.mozilla.com/spoke), our scene creation tool, or the "options" dialog on the scene browser.
+Hubs currently has five built-in scenes for you to choose from. If you're an advanced user, you can also create your own custom scene, either using [Spoke](https://github.com/Hubs-Foundation/spoke), our scene creation tool, or the "options" dialog on the scene browser.
 
 ## Lobbies and Rooms
 Once you create a room, you'll be placed in the room's lobby. The lobby allows you to preview the room and any users who might already be in the room. 
